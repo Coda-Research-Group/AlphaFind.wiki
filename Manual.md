@@ -102,7 +102,7 @@ At the bottom of the page, on the right side, the user can find the "Export all 
 
 ## Bug reporting
 
-If you encounter an error or have an idea for an improvement, please send a report to David Procházka (davidprochazka@mail.muni.cz). Thank you!
+If you encounter an error or have an idea for an improvement, please send a report to David Procházka (davidprochazka@mail.muni.cz) or open a GitHub issue. Thank you!
 
 ## References
 
