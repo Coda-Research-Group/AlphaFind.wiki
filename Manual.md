@@ -96,8 +96,8 @@ At the bottom of the page, on the right side, the user can find the "Export all 
 
 | OS | Version | Chrome | Firefox | Edge | Safari |
 |----|---------|--------|---------|------|--------|
-| Linux | Ubuntu 20.04 |  | 120.0.1 | N/A | N/A |
-| Windows | 10 | 120.0.6099.71 | 120.0.1 | 120.0.2210.61 | N/A |
+| Linux | Ubuntu 20.04 | 120.0.6099.109 | 120.0.1 | N/A | N/A |
+| Windows | 10 | 120.0.6099.109 | 120.0.1 | 120.0.2210.61 | N/A |
 | MacOS | Sonoma 14.2 | 120.0.6099.109 | 120.0.1 | N/A | 17.2 |
 
 ## Bug reporting
