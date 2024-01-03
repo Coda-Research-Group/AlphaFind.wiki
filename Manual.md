@@ -89,8 +89,9 @@ At the bottom of the page, on the right side, the user can find the "Export all 
 
 ## Features and limitations
 
-* The application uses US-align \[Zhang2022\] to align the proteins and to calculate the TM-Score, RMSD and sequential identity.
-* The application uses AlphaFoldDB files in version 3, before the v4 update from November 2022 which improved predictions for <span dir="">\~</span>4% of structures.
+* The application uses US-align \[Zhang2022\] to align the proteins and to calculate the TM-Score, RMSD, and sequential identity.
+* The application uses AlphaFoldDB files in version 3, before the v4 update from November 2022, which improved predictions for <span dir="">\~</span>4% of structures.
+* The results provided by AlphaFind are approximate; the engine can not guarantee that the best possible results for a given query will be found.
 
 ## Browser compatibility
 
