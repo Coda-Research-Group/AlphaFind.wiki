@@ -85,7 +85,7 @@ The user can select from six distinct visualization modes: **Cartoon**, **Surfac
 
 ### Exporting results
 
-At the bottom of the page, on the right side, the user can find the "Export all to CSV" button to export the found UniProt IDs into a file in CSV format.
+At the bottom of the page, on the right side, the user can find the "Export all to CSV" button to export the found information into a file in CSV format.
 
 <img width="1363" alt="Screenshot_2023-12-12_at_15 36 19" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/7f8efe0b-a551-419a-8667-1aa6936e7740">
 
