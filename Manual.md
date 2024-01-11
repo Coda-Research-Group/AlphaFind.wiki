@@ -16,7 +16,9 @@ The main page features a search bar and three sample use cases that demonstrate 
 
 The application accepts either **UniProt ID** (UniProt \[UniProt2019\] accession number) or **PDB ID** (Protein Data Bank \[PDB2000\] accession number) or **Gene Symbol**.
 
-Examples of UniProt IDs accepted by **AlphaFind** are A0A346LI80, I1VZV6, P10632, or P25687. Using UniProt entry name (e.g., A0A159JYF7_9DIPT, AUX1_ARATH, F4HT52_ARATH) or UniProt accession number with identification of fragments (e.g., Q8WZ42-F1, Q8WZ42-F2) is not supported by **AlphaFind**. Additionally, the user can input PDB ID or Gene Symbol. Examples of PDB IDs accepted by **AlphaFind**: 12AS, "12AS:A". By default, chain ":A" is used when no chain is specified. When the user specifies the Gene Symbol, it is translated into a UniProt ID. Gene Symbol examples: "HBA" and "NLGN1".
+Examples of UniProt IDs accepted by **AlphaFind** are A0A346LI80, I1VZV6, P10632, or P25687. Using UniProt entry name (e.g., A0A159JYF7_9DIPT, AUX1_ARATH, F4HT52_ARATH) or UniProt accession number with identification of fragments (e.g., Q8WZ42-F1, Q8WZ42-F2) is not supported by **AlphaFind**.
+
+Additionally, the user can input PDB ID or Gene Symbol, which is automatically translated into a UniProt ID. Examples of PDB IDs accepted by **AlphaFind**: 12AS, "12AS:A". By default, chain ":A" is used when no chain is specified. Gene Symbol examples: "HBA" and "NLGN1".
 
 ## Calculation progress page
 
