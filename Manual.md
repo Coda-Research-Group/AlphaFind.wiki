@@ -8,7 +8,7 @@ The application consists of three pages: the Main page, the Calculation progress
 
 ## Main page
 
-<img width="1924" alt="Screenshot_2023-12-18_at_7 56 39" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/ada3cccf-8cac-4997-8533-2987fd42ceac">
+<img width="1934" alt="Screenshot 2024-01-11 at 10 17 59" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/319c6e45-dd3a-4fc5-a70a-e1cfe68a7b3c">
 
 The main page features a search bar and three sample use cases that demonstrate the functionality of the application. Clicking the search icon (<img width="20" alt="Screenshot 2023-12-18 at 10 26 28" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/665bdf25-6d1c-4453-bf90-de42ddbb3d99">) initiates the search for the 50 most structurally similar structures, relative to the queried protein. The user is then redirected to the Calculation progress page.
 
@@ -26,14 +26,14 @@ All requests are queued by default, meaning that the response time depends on th
 
 * When the load on the application is low, the query is usually answered within seconds or possibly tens of seconds, and a simple loading page is shown (the figure below).
 
-<img width="1552" alt="Screenshot_2023-12-12_at_15 31 05" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/3f5b1716-e061-4d66-a4df-4ea557506e65">
+<img width="1934" alt="Screenshot 2024-01-11 at 10 17 48" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/673089bf-3b90-462c-93e7-61c0815693f7">
 
 * When the demand for the application rises, it offers the user detailed information about their request and its state. This page (see the figure below) informs the user how the search proceeds:
   1. The position of the query in the queue.
   2. An estimate of how long until the results will be ready.
   3. A link where the results will be stored once the search is complete.
 
-<img width="1552" alt="Screenshot_2023-12-12_at_15 32 20" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/23856eeb-3e5f-4dd8-bb0d-15c875506b60">
+<img width="1934" alt="Screenshot 2024-01-11 at 10 18 18" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/04e1d276-24b5-44ca-97b2-be080a175ef6">
 
 ### Details of the search process
 
@@ -45,7 +45,7 @@ The search itself is a three-stage process:
 
 ## Results page
 
-<img width="1552" alt="Screenshot_2023-12-12_at_15 33 05" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/a86bd075-3fdf-4a3f-8717-6ea5444673db">
+<img width="1934" alt="Screenshot 2024-01-11 at 10 18 37" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/2b5bef1c-7b85-4134-aaeb-244ee440334d">
 
 The Results page provides information about the query protein and the results. The top part contains additional details about the query protein, such as the name of the protein and organism, a link to AlphaFoldDB, and the search time.
 
@@ -69,17 +69,19 @@ The result table consists of seven columns:
 
 **AlphaFind** integrates NGL Viewer \[Rose2016\] to show the structural overlaps of the proteins. The query protein is displayed in yellow color, while the selected similar protein is in blue. The user can invoke the customization section by clicking the icon (<img width="20" alt="Screenshot 2023-12-18 at 10 31 20" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/03de5f0a-ea9c-4498-a5e0-8e585de25f16">) in the top left corner.
 
-<img width="995" alt="image" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/ab01b753-77e2-4d2b-935f-d15d2bcc9a8b">
+<img width="831" alt="Screenshot 2024-01-11 at 10 24 59" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/75c4be45-0bd6-4230-a970-f9e6a9692b3b">
 
 
 The user can enable or disable which proteins to visualize.
 
-<img width="954" alt="Screenshot_2023-12-08_at_11 20 32" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/fdaabf1d-d8b2-405b-a81a-e2d9840affb5">
+<img width="835" alt="Screenshot 2024-01-11 at 10 25 03" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/fbddfd83-5c9f-4d7e-bb23-c9f89cdbd0aa">
+<img width="819" alt="Screenshot 2024-01-11 at 10 25 12" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/1d9faed9-930c-40a1-bfb2-7a1f80714612">
 
 
 The user can select from six distinct visualization modes: **Cartoon**, **Surface**, **Ball + Stick**, **Spacefill**, **Trace**, and **Licorice**.
 
-<img width="961" alt="Screenshot_2023-12-08_at_11 20 38" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/20c2f5b3-2b54-4d81-9532-ba894b2b84a7">
+<img width="839" alt="Screenshot 2024-01-11 at 10 25 17" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/b87f02f4-6ecd-4a54-920a-9ed45667d8bc">
+
 
 ### Exporting results
 
