@@ -2,7 +2,7 @@
 
 # Overview
 
-**AlphaFind** is a web-based search engine that allows for structure-based search of the entire AlphaFold Protein Structure Database \[Varadi2022\]. Both Uniprot IDs and PDB IDs are accepted as input -- AlphaFind will return the most similar proteins found within AlphaFold DB, with an option to perform additional search in order to extend and refine the results further. The search results are grouped by their source organism and displayed along with their TM-Score and RMSD measures (relative to the query protein). 3D visualizations of the structural overlap of the proteins are provided using NGL Viewer, and the additional filters at the top of the results table can be used to find specific organisms or Uniprot IDs.
+**AlphaFind** is a web-based search engine that allows for structure-based search of the entire AlphaFold Protein Structure Database \[Varadi2022\]. Uniprot ID, PDB ID, or Gene Symbol is accepted as input – AlphaFind will return the most similar proteins found within AlphaFold DB, with an option to perform additional search in order to extend and refine the results further. The search results are grouped by their source organism and displayed along with their TM-Score and RMSD measures (relative to the query protein). 3D visualizations of the structural overlap of the proteins are provided using NGL Viewer, and the additional filters at the top of the results table can be used to find specific organisms or Uniprot IDs.
 
 The application consists of three pages: the Main page, the Calculation progress page, and the Results page.
 
@@ -14,11 +14,9 @@ The main page features a search bar and three sample use cases that demonstrate 
 
 ### Supported identifiers
 
-The application accepts either **UniProt ID** (UniProt \[UniProt2019\] accession number) or **PDB ID** (Protein Data Bank \[PDB2000\] accession number).
+The application accepts either **UniProt ID** (UniProt \[UniProt2019\] accession number) or **PDB ID** (Protein Data Bank \[PDB2000\] accession number) or **Gene Symbol**.
 
-Examples of UniProt IDs accepted by **AlphaFind** are A0A346LI80, I1VZV6, P10632, or P25687. Using UniProt entry name (e.g., A0A159JYF7_9DIPT, AUX1_ARATH, F4HT52_ARATH) or UniProt accession number with identification of fragments (e.g., Q8WZ42-F1, Q8WZ42-F2) is not supported by **AlphaFind**.
-
-Additionally, the user can input PDB ID. Examples of PDB IDs accepted by **AlphaFind**: 12AS, "12AS:A". By default, chain ":A" is used when no chain is specified.
+Examples of UniProt IDs accepted by **AlphaFind** are A0A346LI80, I1VZV6, P10632, or P25687. Using UniProt entry name (e.g., A0A159JYF7_9DIPT, AUX1_ARATH, F4HT52_ARATH) or UniProt accession number with identification of fragments (e.g., Q8WZ42-F1, Q8WZ42-F2) is not supported by **AlphaFind**. Additionally, the user can input PDB ID or Gene Symbol. Examples of PDB IDs accepted by **AlphaFind**: 12AS, "12AS:A". By default, chain ":A" is used when no chain is specified. When the user specifies the Gene Symbol, it is translated into a UniProt ID. Gene Symbol examples: "HBA" and "NLGN1".
 
 ## Calculation progress page
 
@@ -69,25 +67,26 @@ The result table consists of seven columns:
 
 **AlphaFind** integrates NGL Viewer \[Rose2016\] to show the structural overlaps of the proteins. The query protein is displayed in yellow color, while the selected similar protein is in blue. The user can invoke the customization section by clicking the icon (<img width="20" alt="Screenshot 2023-12-18 at 10 31 20" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/03de5f0a-ea9c-4498-a5e0-8e585de25f16">) in the top left corner.
 
-<img width="831" alt="Screenshot 2024-01-11 at 10 24 59" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/75c4be45-0bd6-4230-a970-f9e6a9692b3b">
+<img width="830" alt="Screenshot 2024-01-11 at 10 54 50" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/be6dd805-2d43-42da-bb7d-25a79ac5ffcf">
 
 
-The user can enable or disable which proteins to visualize.
+The user can adjust the opacity of displayed proteins.
 
-<img width="835" alt="Screenshot 2024-01-11 at 10 25 03" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/fbddfd83-5c9f-4d7e-bb23-c9f89cdbd0aa">
-<img width="819" alt="Screenshot 2024-01-11 at 10 25 12" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/1d9faed9-930c-40a1-bfb2-7a1f80714612">
+<img width="809" alt="Screenshot 2024-01-11 at 10 54 55" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/3ccc40e4-9c13-46ee-abf0-6755a762243d">
+<img width="826" alt="Screenshot 2024-01-11 at 10 55 01" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/1d9ac24b-78d6-4927-84a0-b65e7c1c3935">
 
 
 The user can select from six distinct visualization modes: **Cartoon**, **Surface**, **Ball + Stick**, **Spacefill**, **Trace**, and **Licorice**.
 
-<img width="839" alt="Screenshot 2024-01-11 at 10 25 17" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/b87f02f4-6ecd-4a54-920a-9ed45667d8bc">
+<img width="836" alt="Screenshot 2024-01-11 at 10 55 06" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/924cc861-e645-4a9f-b5b5-0d0a864ace5b">
 
 
 ### Exporting results
 
 At the bottom of the page, on the right side, the user can find the "Export all to CSV" button to export the found information into a file in CSV format.
 
-<img width="1363" alt="Screenshot_2023-12-12_at_15 36 19" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/7f8efe0b-a551-419a-8667-1aa6936e7740">
+<img width="1386" alt="Screenshot 2024-01-11 at 10 56 56" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/d5cad639-9f8c-4999-a3c8-6a2e37ee60f4">
+
 
 ## Features and limitations
 
