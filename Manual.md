@@ -1,4 +1,4 @@
-<img width="485" alt="logo-transparent-small" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/c01a2017-cfb9-4f30-9e78-35fbdcc44204">
+<img width="970" alt="logo" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/4dc406a7-fe65-4522-a8a4-e5852790d97b">
 
 # Overview
 
