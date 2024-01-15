@@ -68,20 +68,30 @@ The result table consists of seven columns:
 
 ### Alignment visualization
 
-**AlphaFind** integrates NGL Viewer \[Rose2016\] to show the structural overlaps of the proteins. The query protein is displayed in yellow color, while the selected similar protein is in blue. The user can invoke the customization section by clicking the icon (<img width="20" alt="Screenshot 2023-12-18 at 10 31 20" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/03de5f0a-ea9c-4498-a5e0-8e585de25f16">) in the top left corner.
+**AlphaFind** integrates NGL Viewer \[Rose2016\] to show the structural overlaps of the proteins. The query protein is displayed in yellow color, while the selected similar protein is in blue. The user can hide the customization section by clicking the icon (<img width="20" alt="Screenshot 2024-01-15 at 08 11 19" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/2e396869-b0e0-4245-9a11-0b9d5ee9b9f5">) in the top left corner. To expand the view to the whole screen, use the toggle fullscreen button (<img width="20" alt="Screenshot 2024-01-15 at 08 14 02" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/8c6dc6a3-5dc2-4d6a-995c-3f718b9b0d68">).
 
-<img width="830" alt="Screenshot 2024-01-11 at 10 54 50" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/be6dd805-2d43-42da-bb7d-25a79ac5ffcf">
+<img width="826" alt="Screenshot 2024-01-15 at 08 07 31" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/dac711e3-de66-4bce-9276-582b68705e31">
 
+<br>
+<br>
 
-The user can adjust the opacity of displayed proteins.
+The user can adjust the opacity of the displayed proteins or hide a protein entirely.
 
-<img width="809" alt="Screenshot 2024-01-11 at 10 54 55" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/3ccc40e4-9c13-46ee-abf0-6755a762243d">
-<img width="826" alt="Screenshot 2024-01-11 at 10 55 01" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/1d9ac24b-78d6-4927-84a0-b65e7c1c3935">
+<img width="821" alt="Screenshot 2024-01-15 at 08 08 05" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/b0a68cd9-42f7-4de6-b463-fe4d0db7b4c0">
 
+<br>
+<br>
+
+In the latter case, the color of the remaining protein is adjusted to better show its structure.
+
+<img width="820" alt="Screenshot 2024-01-15 at 08 08 22" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/33c38f79-b224-4b9a-95eb-cf0f2c6ba219">
+
+<br>
+<br>
 
 The user can select from six distinct visualization modes: **Cartoon**, **Surface**, **Ball + Stick**, **Spacefill**, **Trace**, and **Licorice**.
 
-<img width="836" alt="Screenshot 2024-01-11 at 10 55 06" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/924cc861-e645-4a9f-b5b5-0d0a864ace5b">
+<img width="831" alt="Screenshot 2024-01-15 at 08 09 00" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/156713a0-6e5a-48d9-96b5-3996231806ec">
 
 
 ### Exporting results
