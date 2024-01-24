@@ -2,7 +2,7 @@
 
 # Overview
 
-**AlphaFind** is a web-based search engine that allows for structure-based search of the entire AlphaFold Protein Structure Database \[Varadi2022\]. Uniprot ID, PDB ID, or Gene Symbol is accepted as input – AlphaFind will return the most similar proteins found within AlphaFold DB, with an option to perform additional search in order to extend and refine the results further. The search results are grouped by their source organism and displayed along with their TM-Score and RMSD measures (relative to the query protein). 3D visualizations of the structural overlap of the proteins are provided using NGL Viewer, and the additional filters at the top of the results table can be used to find specific organisms or Uniprot IDs.
+**[AlphaFind](https://alphafind.fi.muni.cz)** is a web-based search engine that allows for structure-based search of the entire AlphaFold Protein Structure Database \[Varadi2022\]. Uniprot ID, PDB ID, or Gene Symbol is accepted as input – AlphaFind will return the most similar proteins found within AlphaFold DB, with an option to perform additional search in order to extend and refine the results further. The search results are grouped by their source organism and displayed along with their TM-Score and RMSD measures (relative to the query protein). 3D visualizations of the structural overlap of the proteins are provided using NGL Viewer, and the additional filters at the top of the results table can be used to find specific organisms or Uniprot IDs.
 
 The application consists of three pages: the Main page, the Calculation progress page, and the Results page.
 
