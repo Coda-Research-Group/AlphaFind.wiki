@@ -10,8 +10,7 @@ The application consists of three pages: the Main page, the Calculation progress
 
 <img width="1961" alt="Screenshot 2024-01-11 at 14 05 16" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/6613e5f0-e783-4708-b148-710d0753cd43">
 
-
-The main page features a search bar and three sample use cases that demonstrate the functionality of the application. Clicking the search icon (<img width="20" alt="Screenshot 2023-12-18 at 10 26 28" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/665bdf25-6d1c-4453-bf90-de42ddbb3d99">) initiates the search for the 50 most structurally similar structures, relative to the queried protein. The user is then redirected to the Calculation progress page.
+The main page features a search bar and three sample use cases demonstrating the application's functionality. Clicking the search icon (<img width="20" alt="Screenshot 2023-12-18 at 10 26 28" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/665bdf25-6d1c-4453-bf90-de42ddbb3d99">) initiates the search for the 50 structurally similar structures relative to the queried protein. The user is then redirected to the Calculation progress page.
 
 ### Supported identifiers
 
