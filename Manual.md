@@ -2,7 +2,7 @@
 
 # Overview
 
-**[AlphaFind](https://alphafind.fi.muni.cz)** is a web-based search engine that allows for structure-based search of the entire AlphaFold Protein Structure Database \[Varadi2022\]. Uniprot ID, PDB ID, or Gene Symbol is accepted as input – AlphaFind will return the most similar proteins found within AlphaFold DB, with an option to perform additional search in order to extend and refine the results further. The search results are grouped by their source organism and displayed along with their TM-Score and RMSD measures (relative to the query protein). 3D visualizations of the structural overlap of the proteins are provided using NGL Viewer, and the additional filters at the top of the results table can be used to find specific organisms or Uniprot IDs.
+**[AlphaFind](https://alphafind.fi.muni.cz)** is a web-based search engine that allows for structure-based search of the entire AlphaFold Protein Structure Database \[Varadi2022\]. Uniprot ID, PDB ID, or Gene Symbol is accepted as input – AlphaFind will return the most similar proteins found within AlphaFold DB, with an option to perform additional search in order to extend and refine the results further. The search results are grouped by their source organism and displayed along with their TM-Score and RMSD measures (relative to the query protein). If the result proteins are experimentally found, we provide all associated PDB IDs. The 3D visualizations of the structural overlap of the proteins are provided using NGL Viewer, and the additional filters at the top of the results table can be used to find specific organisms or Uniprot IDs.
 
 The application consists of three pages: the Main page, the Calculation progress page, and the Results page.
 
@@ -55,6 +55,10 @@ The result table consists of seven columns:
 
 * **Organism** – The name of the source organism.
 * **UniProt ID** – UniProt \[UniProt2019\] accession number.
+  * If experimental structures corresponding to the UniProt ID are found, the following icon appears next to the UniProt ID: <img width="45" alt="Screenshot 2024-04-08 at 10 28 06" src="https://github.com/Coda-Research-Group/AlphaFind/assets/9000778/aa966eb4-8db0-4f4a-a41b-3e4e03d852a4">, where "316" denotes the number of experimental structures found. Upon clicking on it, a pop-up with the PDB IDs of the experimental structures appears:
+
+     <img width="400" alt="Screenshot 2024-04-08 at 12 28 06" src="https://github.com/Coda-Research-Group/AlphaFind/assets/9000778/5e968a83-e57d-43cf-99ea-3e75c7bb00ec">
+
 * **Global Similarity**
   * **TM-Score** – Template modeling score, a global measure of similarity between two protein structures. TM-scores, as well as the other similarity metrics in this table, are calculated using US-align \[Zhang2022\].
 * **Local Similarity**
