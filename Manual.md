@@ -47,7 +47,7 @@ The search itself is a three-stage process:
 
 <img width="1934" alt="Screenshot 2024-01-11 at 10 18 37" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/2b5bef1c-7b85-4134-aaeb-244ee440334d">
 
-The Results page provides information about the query protein and the results. The top part contains additional details about the query protein, such as the name of the protein and organism, a link to AlphaFoldDB, and the search time.
+The Results page provides information about the query protein and the results. The top part contains additional details about the query protein, such as the name of the protein and organism, a link to UniProt DB, and the search time.
 
 The results are organized in a table below, where the most similar proteins are grouped according to the name of the source organism. The table rows can be expanded using (<img width="15" alt="Screenshot 2023-12-18 at 10 28 06" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/34546ee9-dee6-4f97-a92e-2eb0d81859b3">), to show the particular proteins within a specific organism. The UniProt ID and similarity metrics displayed next to the organism's name correspond to the most similar protein found in that organism.
 
@@ -102,6 +102,8 @@ The user can select from six distinct visualization modes: **Cartoon**, **Surfac
 At the bottom of the page, on the right side, the user can find the "Export all to CSV" button to export the found information into a file in CSV format.
 
 <img width="1386" alt="Screenshot 2024-01-11 at 10 56 56" src="https://github.com/Coda-Research-Group/AlphaFind/assets/2158418/d5cad639-9f8c-4999-a3c8-6a2e37ee60f4">
+
+The CSV contains the following columns: _UniProtID, Name, Organism, TM-Score, RMSD, Aligned Residues, Taxonomy ID, Experimental PDB IDs, Sequence, Gene, Is Reviewed (SwissProt)_
 
 
 ## Features and limitations
